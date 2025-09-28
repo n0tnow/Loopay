@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(python:*)",
+      "Bash(algokit compile:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

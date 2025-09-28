@@ -1,0 +1,35 @@
+{
+  "name": "loopay",
+  "version": "1.0.0",
+  "description": "Algorand LocalNet bill payment aggregation with savings, swaps, AI suggestions, and NFT receipts",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*",
+    "tools"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "dev": "npm run dev --workspaces",
+    "test": "npm run test --workspaces",
+    "seed": "npm run seed --workspace=tools",
+    "web:dev": "npm run dev --workspace=web",
+    "web:build": "npm run build --workspace=web",
+    "sdk:build": "npm run build --workspace=@loopay/sdk",
+    "contracts:build": "cd contracts && algokit compile",
+    "contracts:deploy": "cd contracts && algokit deploy",
+    "localnet:start": "algokit localnet start",
+    "localnet:stop": "algokit localnet stop",
+    "localnet:reset": "algokit localnet reset"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "prettier": "^3.0.0",
+    "eslint": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}

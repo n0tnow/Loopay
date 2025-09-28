@@ -1,0 +1,35 @@
+version: '3.8'
+
+services:
+  # AlgoKit LocalNet provides Algorand node, indexer, and KMD
+  # This file is for any additional services we might need
+
+  # IPFS node (optional - Pinata is used instead)
+  # ipfs:
+  #   image: ipfs/kubo:latest
+  #   ports:
+  #     - "5001:5001"
+  #     - "8080:8080"
+  #   volumes:
+  #     - ./ipfs_data:/data/ipfs
+
+  # Redis for caching (optional)
+  # redis:
+  #   image: redis:alpine
+  #   ports:
+  #     - "6379:6379"
+
+  # PostgreSQL for additional data storage (optional)
+  # postgres:
+  #   image: postgres:15
+  #   environment:
+  #     POSTGRES_DB: loopay
+  #     POSTGRES_USER: loopay
+  #     POSTGRES_PASSWORD: password
+  #   ports:
+  #     - "5432:5432"
+  #   volumes:
+  #     - postgres_data:/var/lib/postgresql/data
+
+# volumes:
+#   postgres_data:

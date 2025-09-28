@@ -1,0 +1,24 @@
+{
+  "name": "tools",
+  "version": "1.0.0",
+  "description": "Loopay development and seeding tools",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "seed": "node dist/seed.js",
+    "test-email": "node dist/test-email.js",
+    "test-pinata": "node dist/test-pinata.js"
+  },
+  "dependencies": {
+    "@loopay/sdk": "file:../packages/sdk",
+    "algosdk": "^2.7.0",
+    "nodemailer": "^6.9.0",
+    "dotenv": "^16.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/nodemailer": "^6.4.0",
+    "typescript": "^5.0.0"
+  }
+}
